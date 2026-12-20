@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="manifest.json">
+  <title>Keamanan RT/RW</title>
+</head>
+<body>
+  <script type="module">
+    if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+    import { getSession, rolePage } from "./js/core/auth.js";
+    const session = getSession();
+    location.replace(session ? rolePage(session.role) : "login.html");
+  </script>
+</body>
+</html>

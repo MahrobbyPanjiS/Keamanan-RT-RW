@@ -1,0 +1,6 @@
+/* Nama file & jalur relatif: web/css/role-warga.css */
+/* Peran/tanggung jawab file: Gaya khusus dashboard warga. */
+/* Status: Tahap 1 - Placeholder (siap diimplementasikan pada tahap berikutnya) */
+.role-warga .btn-primary, body[data-role="warga"] .btn-primary { background: #147d64; }
+.role-warga .page-heading h1, body[data-role="warga"] .page-heading h1 { color: var(--accent-strong); }
+.sos-button { min-height: 56px; width: 100%; font-size: 17px; letter-spacing: .04em; }

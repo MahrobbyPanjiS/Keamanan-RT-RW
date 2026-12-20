@@ -1,0 +1,6 @@
+/* Nama file & jalur relatif: web/css/role-rw.css */
+/* Peran/tanggung jawab file: Gaya khusus dashboard Ketua RW. */
+/* Status: Tahap 1 - Placeholder (siap diimplementasikan pada tahap berikutnya) */
+.dashboard { --accent: #7357a8; --accent-strong: #563d87; --accent-soft: #ece6f5; }
+:root[data-theme="dark"] .dashboard { --accent: #a88be0; --accent-strong: #c6aff1; --accent-soft: #332a46; }
+.metric strong { color: var(--accent); }

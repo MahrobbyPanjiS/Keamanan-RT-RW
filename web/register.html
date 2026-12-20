@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="manifest.json">
+  <title>Daftar Warga — Keamanan RT/RW</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="demo-banner">MODE DEMO LOKAL · DATA FIKTIF</div>
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="register-title">
+      <h1 id="register-title">Daftar warga mandiri</h1>
+      <p class="subhead">Status awal: <strong>MENUNGGU_VERIFIKASI</strong></p>
+      <form id="register-form" class="form-grid">
+        <div class="field"><label for="nama_lengkap">Nama Lengkap</label><input id="nama_lengkap" name="nama_lengkap" required></div>
+        <div class="field"><label for="no_hp">No. HP / WhatsApp</label><input id="no_hp" name="no_hp" inputmode="tel" value="081200000003" required></div>
+        <div class="field field-address"><label for="alamat">Alamat</label><input id="alamat" name="alamat" placeholder="Blok G12 No 13" required><span class="address-example">Contoh: Blok G12 No 13</span></div>
+        <div class="field"><label for="unit_rt">Unit RT</label><input id="unit_rt" name="unit_rt" value="RT 01"></div>
+        <div class="field"><label for="status_hunian">Status Hunian</label><select id="status_hunian" name="status_hunian"><option>PEMILIK</option><option>KONTRAK</option><option>KELUARGA</option></select></div>
+        <div class="field"><label for="plat_kendaraan">Plat Kendaraan (opsional)</label><input id="plat_kendaraan" name="plat_kendaraan" value="B 0000 XYZ"></div>
+        <div class="field"><label for="kontak_darurat">Kontak Darurat (opsional)</label><input id="kontak_darurat" name="kontak_darurat"></div>
+        <button class="btn btn-primary" type="submit">Kirim pendaftaran</button>
+        <a class="btn" href="login.html" style="text-align:center;text-decoration:none">Kembali ke login</a>
+      </form>
+    </section>
+  </main>
+  <script type="module" src="js/roles/page-register.js"></script>
+  <script type="module">if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "Keamanan RT/RW - Rust",
+  "image": "mcr.microsoft.com/devcontainers/rust:1",
+  "forwardPorts": [8080],
+  "postCreateCommand": "rustc --version && cargo --version",
+  "customizations": {
+    "vscode": {
+      "extensions": ["rust-lang.rust-analyzer"]
+    }
+  }
+}

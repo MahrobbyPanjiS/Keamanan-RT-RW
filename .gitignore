@@ -1,0 +1,37 @@
+# Lingkungan dan konfigurasi lokal
+.env
+.env.*
+!.env.example
+
+# Database dan artefak SQLite
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite*
+
+# Upload, pencadangan, dan log runtime
+storage/uploads/*
+!storage/uploads/**/.gitkeep
+storage/backups/*
+!storage/backups/**/.gitkeep
+storage/logs/*
+!storage/logs/**/.gitkeep
+storage/data/*
+!storage/data/**/.gitkeep
+
+# Rahasia, sertifikat, dan kunci
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Rust
+/target/
+**/target/
+
+# Editor dan OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

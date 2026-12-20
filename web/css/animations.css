@@ -1,0 +1,21 @@
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(-14px) scale(.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes live-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--urgency-sos) 45%, transparent); }
+  50% { box-shadow: 0 0 0 8px transparent; }
+}
+.pulse-live { animation: live-pulse 1.8s ease-out infinite; }
+.dynamic-island {
+  position: fixed; z-index: 120; top: 28px; left: 50%; transform: translate(-50%, -16px) scale(.92);
+  max-width: calc(100% - 32px); height: 0; overflow: hidden; opacity: 0;
+  border-radius: 999px; background: #20262b; color: #fff; text-align: center;
+  white-space: nowrap; text-overflow: ellipsis; transition: height .22s ease, opacity .18s ease, transform .22s ease;
+}
+.dynamic-island.active { height: 38px; padding: 9px 16px; opacity: 1; transform: translate(-50%, 0) scale(1); }
+.dynamic-island.island-sos, .dynamic-island.island-emergency { background: #b42318; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

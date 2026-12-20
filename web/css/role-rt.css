@@ -1,0 +1,5 @@
+/* Nama file & jalur relatif: web/css/role-rt.css */
+/* Peran/tanggung jawab file: Gaya khusus dashboard Ketua RT. */
+/* Status: Tahap 1 - Placeholder (siap diimplementasikan pada tahap berikutnya) */
+.dashboard:has(.role-chip) { --accent: #2878b8; --accent-strong: #1f6397; --accent-soft: #dceaf5; }
+.metric { border-top: 3px solid #2878b8; }

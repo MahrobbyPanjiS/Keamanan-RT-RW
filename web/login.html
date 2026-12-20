@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="manifest.json">
+  <title>Masuk — Keamanan RT/RW</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="demo-banner">MODE DEMO LOKAL · DATA FIKTIF · BELUM AUTENTIKASI SERVER</div>
+  <main class="auth-page">
+    <section class="auth-card" aria-labelledby="login-title">
+      <div class="brand-mark" aria-hidden="true">KR</div>
+      <h1 id="login-title">Masuk ke lingkungan demo</h1>
+      <p class="subhead">Satu pintu untuk empat peran operasional.</p>
+      <form id="login-form" class="form-grid">
+        <div class="field">
+          <label for="username">Nama pengguna</label>
+          <input id="username" name="username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Kata sandi</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="btn btn-primary" type="submit">Masuk</button>
+        <a class="btn" href="register.html" style="text-align:center;text-decoration:none">Daftar warga mandiri</a>
+      </form>
+      <section id="demo-accounts" aria-label="Akun demo">
+        <p class="address-example">Isi cepat akun demo</p>
+        <div class="demo-grid">
+          <button class="btn" type="button" data-username="warga.demo" data-password="demo">Warga</button>
+          <button class="btn" type="button" data-username="petugas.demo" data-password="demo">Petugas</button>
+          <button class="btn" type="button" data-username="rt.demo" data-password="demo">RT</button>
+          <button class="btn" type="button" data-username="rw.demo" data-password="demo">RW</button>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script type="module" src="js/roles/page-login.js"></script>
+  <script type="module">if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});</script>
+</body>
+</html>
